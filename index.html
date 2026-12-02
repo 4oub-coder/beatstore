@@ -822,7 +822,12 @@ window.__MCS_PATCHES__ = {"additions":[{"id":59,"title":"Still Around","bpm":"�
   _next = _next.concat(p.additions);
   BEATS.splice.apply(BEATS, [0, BEATS.length].concat(_next));
   /* Previews are pre-cut files with the voice tags baked in (previews/preview-<id>.mp3) */
-  BEATS.forEach(function(b){ b.audioUrl = "previews/preview-" + b.id + ".mp3"; b.previewStart = 0; delete b.midTagAt; delete b.midTagTimes; });
+  BEATS.push(
+  {id:61,title:"SOMEWHERE ELSE",bpm:"—",key:"—",vibe:"Full Track",duration:"—",audioUrl:"x",previewStart:0,leasePrice:35,wavPrice:65,exclusivePrice:500,leaseUrl:"https://businb.gumroad.com/l/nukcbb",wavUrl:"https://businb.gumroad.com/l/lbuhzp",exclusiveUrl:"",tags:["R&B","Rapper","Singer"],available:true},
+  {id:62,title:"No Turning back",bpm:"—",key:"—",vibe:"Full Track",duration:"—",audioUrl:"x",previewStart:0,leasePrice:35,wavPrice:65,exclusivePrice:500,leaseUrl:"https://businb.gumroad.com/l/vngmfh",wavUrl:"https://businb.gumroad.com/l/sqtqgk",exclusiveUrl:"",tags:["Singer","Rapper","R&B"],available:true},
+  {id:63,title:"Bonus Round",bpm:"—",key:"—",vibe:"Full Track",duration:"—",audioUrl:"x",previewStart:0,leasePrice:35,wavPrice:65,exclusivePrice:500,leaseUrl:"https://businb.gumroad.com/l/joaef",wavUrl:"https://businb.gumroad.com/l/jbitsw",exclusiveUrl:"",tags:["Singer","Rapper"],available:true}
+);
+BEATS.forEach(function(b){ b.audioUrl = "previews/preview-" + b.id + ".mp3"; b.previewStart = 0; delete b.midTagAt; delete b.midTagTimes; });
   if (typeof renderBeats === "function") renderBeats();
 })();
 </script>
