@@ -20,9 +20,9 @@
   </script>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>MCS — Musician's Creative Suite | Original Production Software, Mixing & Mastering</title>
-  <meta name="description" content="MCS — Musician's Creative Suite. Original music production software, built from scratch by a team of developers — not a template or preset pack — plus professional mixing & mastering."/>
-  <meta name="keywords" content="MCS, original music production software, mastering service, mixing and mastering, producer tools"/>
+  <title>MCS — Musician's Creative Suite | Production Software, Mastering & Free MIDI Tools for Mac</title>
+  <meta name="description" content="MCS — Musician's Creative Suite. Original music production software, professional mastering, and free MIDI tools for Mac: turn images into chords and melodies with Spectra, or make riffs evolve with Planetes."/>
+  <meta name="keywords" content="MCS, original music production software, mastering service, mixing and mastering, producer tools, free MIDI tool, free MIDI generator, image to MIDI, MIDI melody generator, free music software Mac, Spectra, Planetes"/>
   <link rel="canonical" href="https://themcsapp.com/"/>
 
   <!-- Open Graph — how the link looks when shared on WhatsApp, Twitter/X, Discord, etc -->
@@ -36,6 +36,55 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="MCS — Original Production Software, Mixing & Mastering"/>
   <meta name="twitter:description" content="Original music production software, built from scratch by a team of developers — not a template. Plus professional mixing & mastering."/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "MCS — Musician's Creative Suite",
+      "url": "https://themcsapp.com/",
+      "sameAs": [
+        "https://www.instagram.com/themcsapp/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Spectra",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "macOS (Apple Silicon)",
+      "description": "Free Mac app that turns any image into chords and a melody, exported as MIDI.",
+      "url": "https://businb.gumroad.com/l/hybrnwt",
+      "publisher": {
+        "@type": "Organization",
+        "name": "MCS"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Planetes",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "macOS (Apple Silicon)",
+      "description": "Free Mac MIDI tool where one note of your riff goes exploring, so the riff evolves every repeat. Exports MIDI.",
+      "url": "https://businb.gumroad.com/l/iqqky",
+      "publisher": {
+        "@type": "Organization",
+        "name": "MCS"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+  </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -615,6 +664,19 @@
     @keyframes spectra-play { 0% { opacity: 1; box-shadow: 0 0 8px rgba(242,165,65,0.6); } 12.5%, 100% { opacity: 0.45; box-shadow: none; } }
     @media (prefers-reduced-motion: reduce) { .spectra-slices span { animation: none; opacity: 0.8; } }
 
+    .lab-rate { margin-top: 14px; padding-top: 12px; border-top: 1px solid #14264a; }
+    .lab-rate-label { font-size: 10px; letter-spacing: 3px; color: #4a6a9a; margin-bottom: 4px; }
+    .lab-stars { display: inline-flex; flex-direction: row-reverse; gap: 4px; text-decoration: none; }
+    .lab-stars span { font-size: 22px; color: #2a3a5a; transition: color 0.15s, transform 0.15s; cursor: pointer; }
+    .lab-stars span:hover, .lab-stars span:hover ~ span { color: #F2A541; transform: translateY(-1px); }
+    .lab-rate-sub { font-size: 10px; color: #3a5a7a; margin-top: 2px; }
+
+    .lab-safe { margin-top: 8px; }
+    .lab-safe summary { list-style: none; cursor: pointer; font-size: 10px; letter-spacing: 1px; color: #4a6a9a; }
+    .lab-safe summary::-webkit-details-marker { display: none; }
+    .lab-safe summary:hover { color: #F2A541; }
+    .lab-safe p { font-size: 10px; color: #3a5a7a; line-height: 1.7; margin-top: 6px; }
+
     .lab-teaser { max-width: 620px; margin: -10px auto 34px; padding: 0 20px; text-align: center; }
     .lab-teaser img {
       width: 100%; display: block; border-radius: 10px;
@@ -773,6 +835,11 @@ setTimeout(() => {
 </section>
 
 
+<div class="section-head" style="padding-bottom:18px;">
+  <p class="section-head-title">MCS FREE LAB</p>
+  <h2 class="section-head-sub" style="font-weight:normal;">Free MIDI tools for Mac · small experiments, free to use</h2>
+</div>
+
 <div class="planetes-free">
   <div class="planetes-orbit" aria-hidden="true"><div class="planetes-moon"></div></div>
   <p class="planetes-eyebrow">FREE TOOL BY MCS</p>
@@ -785,6 +852,15 @@ setTimeout(() => {
   </div>
   <a class="planetes-btn" href="https://businb.gumroad.com/l/iqqky" target="_blank">GET PLANETES FREE →</a>
   <p class="planetes-note">macOS · Apple Silicon. The first time, macOS may ask you to click "Open Anyway" in Privacy &amp; Security. That's because the app isn't registered with Apple yet, not because anything is wrong with it.</p>
+  <details class="lab-safe">
+    <summary>"Apple could not verify"? ›</summary>
+    <p>That's macOS being careful with apps from outside the App Store, not a sign of anything malicious. Planetes is safe. Click Done, then go to System Settings → Privacy &amp; Security and click "Open Anyway".</p>
+  </details>
+  <div class="lab-rate">
+    <p class="lab-rate-label">TRIED PLANETES? RATE IT</p>
+    <a class="lab-stars" href="https://businb.gumroad.com/l/iqqky" target="_blank" aria-label="Rate Planetes on Gumroad"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></a>
+    <p class="lab-rate-sub">Ratings are left on Gumroad by people who downloaded it.</p>
+  </div>
 </div>
 
 <div class="planetes-free">
@@ -799,6 +875,15 @@ setTimeout(() => {
   </div>
   <a class="planetes-btn" href="https://businb.gumroad.com/l/hybrnwt" target="_blank">GET SPECTRA FREE →</a>
   <p class="planetes-note">macOS · Apple Silicon. Free to use in any track. Releasing something made with it? Credit @themcsapp.</p>
+  <details class="lab-safe">
+    <summary>"Apple could not verify"? ›</summary>
+    <p>That's macOS being careful with apps from outside the App Store, not a sign of anything malicious. Spectra is safe. Click Done, then go to System Settings → Privacy &amp; Security and click "Open Anyway".</p>
+  </details>
+  <div class="lab-rate">
+    <p class="lab-rate-label">TRIED SPECTRA? RATE IT</p>
+    <a class="lab-stars" href="https://businb.gumroad.com/l/hybrnwt" target="_blank" aria-label="Rate Spectra on Gumroad"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></a>
+    <p class="lab-rate-sub">Ratings are left on Gumroad by people who downloaded it.</p>
+  </div>
 </div>
 
 <div class="lab-teaser">
