@@ -599,6 +599,22 @@
     .planetes-btn:hover { background: rgba(242,165,65,0.12); }
     .planetes-note { font-size: 10px; color: #3a5a7a; line-height: 1.7; margin-top: 12px; }
 
+    .spectra-slices { display: flex; gap: 3px; justify-content: center; height: 34px; margin: 0 auto 14px; }
+    .spectra-slices span {
+      width: 9px; border-radius: 2px; opacity: 0.45;
+      animation: spectra-play 4s steps(1) infinite;
+    }
+    .spectra-slices span:nth-child(1) { background: #5b3a8c; height: 60%; align-self: flex-end; animation-delay: 0s; }
+    .spectra-slices span:nth-child(2) { background: #7a3a86; height: 80%; align-self: flex-end; animation-delay: .5s; }
+    .spectra-slices span:nth-child(3) { background: #a33c6e; height: 70%; align-self: flex-end; animation-delay: 1s; }
+    .spectra-slices span:nth-child(4) { background: #c24a4a; height: 100%; align-self: flex-end; animation-delay: 1.5s; }
+    .spectra-slices span:nth-child(5) { background: #d9773a; height: 85%; align-self: flex-end; animation-delay: 2s; }
+    .spectra-slices span:nth-child(6) { background: #e0a83c; height: 65%; align-self: flex-end; animation-delay: 2.5s; }
+    .spectra-slices span:nth-child(7) { background: #a7b642; height: 75%; align-self: flex-end; animation-delay: 3s; }
+    .spectra-slices span:nth-child(8) { background: #5f9a4a; height: 55%; align-self: flex-end; animation-delay: 3.5s; }
+    @keyframes spectra-play { 0% { opacity: 1; box-shadow: 0 0 8px rgba(242,165,65,0.6); } 12.5%, 100% { opacity: 0.45; box-shadow: none; } }
+    @media (prefers-reduced-motion: reduce) { .spectra-slices span { animation: none; opacity: 0.8; } }
+
     .lab-teaser { max-width: 620px; margin: -10px auto 34px; padding: 0 20px; text-align: center; }
     .lab-teaser img {
       width: 100%; display: block; border-radius: 10px;
@@ -769,6 +785,20 @@ setTimeout(() => {
   </div>
   <a class="planetes-btn" href="https://businb.gumroad.com/l/iqqky" target="_blank">GET PLANETES FREE →</a>
   <p class="planetes-note">macOS · Apple Silicon. The first time, macOS may ask you to click "Open Anyway" in Privacy &amp; Security. That's because the app isn't registered with Apple yet, not because anything is wrong with it.</p>
+</div>
+
+<div class="planetes-free">
+  <div class="spectra-slices" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <p class="planetes-eyebrow">MCS FREE LAB · EXP 03</p>
+  <h2 class="planetes-title">SPECTRA</h2>
+  <p class="planetes-text">Turn any image into music. Colour picks the chord, the brightest spots draw the melody. Photos, artwork, screenshots: everything plays.</p>
+  <div class="planetes-safe">
+    <span>No viruses or malware</span>
+    <span>No tracking</span>
+    <span>Works fully offline</span>
+  </div>
+  <a class="planetes-btn" href="https://businb.gumroad.com/l/hybrnwt" target="_blank">GET SPECTRA FREE →</a>
+  <p class="planetes-note">macOS · Apple Silicon. Free to use in any track. Releasing something made with it? Credit @themcsapp.</p>
 </div>
 
 <div class="lab-teaser">
