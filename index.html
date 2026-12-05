@@ -560,6 +560,45 @@
     }
     .email-capture-btn:hover { background: #ffe090; }
 
+
+    /* Planetes — free tool block, lowkey */
+    .planetes-free {
+      max-width: 520px; margin: 10px auto 30px; padding: 26px 22px;
+      border: 1px solid #1a3060; border-radius: 10px; text-align: center;
+      background: rgba(11,13,18,0.6);
+    }
+    .planetes-orbit { width: 64px; height: 64px; margin: 0 auto 12px; position: relative; }
+    .planetes-orbit::before {
+      content: ''; position: absolute; inset: 0; border-radius: 50%;
+      border: 1px dashed rgba(242,165,65,0.45);
+    }
+    .planetes-orbit::after {
+      content: ''; position: absolute; left: 29px; top: 29px; width: 6px; height: 6px;
+      border-radius: 50%; background: #e8e6e1;
+    }
+    .planetes-moon { position: absolute; inset: 0; animation: planetes-spin 9s linear infinite; }
+    .planetes-moon::before {
+      content: ''; position: absolute; left: 26px; top: -6px; width: 12px; height: 12px;
+      border-radius: 50%; background: #F2A541; box-shadow: 0 0 10px rgba(242,165,65,0.6);
+    }
+    @keyframes planetes-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .planetes-moon { animation: none; } }
+    .planetes-eyebrow { font-size: 10px; letter-spacing: 4px; color: #4a6a9a; margin-bottom: 6px; }
+    .planetes-title { font-size: 20px; letter-spacing: 4px; color: #f8f4e0; font-weight: bold; margin-bottom: 8px; }
+    .planetes-text { font-size: 12px; color: #8fb0d8; line-height: 1.8; margin-bottom: 12px; }
+    .planetes-safe {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px;
+      font-size: 11px; letter-spacing: 1px; color: #7fa6d6; margin-bottom: 14px;
+    }
+    .planetes-safe span::before { content: "✓ "; color: #F2A541; }
+    .planetes-btn {
+      display: inline-block; padding: 11px 24px; border-radius: 4px;
+      border: 1px solid #F2A541; color: #F2A541; text-decoration: none;
+      font-size: 12px; letter-spacing: 3px; font-weight: bold; transition: background 0.2s;
+    }
+    .planetes-btn:hover { background: rgba(242,165,65,0.12); }
+    .planetes-note { font-size: 10px; color: #3a5a7a; line-height: 1.7; margin-top: 12px; }
+
     @media (max-width: 600px) {
       .hero-title { font-size: 40px; }
       header { padding: 16px 20px; }
@@ -702,12 +741,28 @@ setTimeout(() => {
     <details><summary>Who owns the music?</summary><p>You do. We only process the file you send, and it is deleted after delivery.</p></details>
     <details><summary>How do I pay?</summary><p>Checkout runs through Gumroad, a well-known secure platform, so you never share payment details with us directly.</p></details>
     <details><summary>How do I open MCS on my Mac for the first time?</summary><p>Download and open the file, then drag the app to your Applications folder. The first time you start it, right-click the app, choose Open, and confirm. After that it opens normally.</p></details>
+    <details><summary>Is Planetes safe to install?</summary><p>Yes. Planetes contains no viruses, no malware and no hidden software. It does not track you, collect data or connect to the internet. It only saves a file when you click Export MIDI. macOS shows a warning the first time because the app isn't registered with Apple yet, not because something is wrong.</p></details>
     <details><summary>Where do I get MCS?</summary><p>Via the Get MCS button above. After purchase you get instant access to your download. Check the product page for details and system requirements.</p></details>
   </div>
   <div class="final-cta">
     <a class="hero-cta" href="https://businb.gumroad.com/l/qlupcx" target="_blank" style="margin-top:0;">GET MCS →</a>
   </div>
 </section>
+
+
+<div class="planetes-free">
+  <div class="planetes-orbit" aria-hidden="true"><div class="planetes-moon"></div></div>
+  <p class="planetes-eyebrow">FREE TOOL BY MCS</p>
+  <h2 class="planetes-title">PLANETES</h2>
+  <p class="planetes-text">A free MIDI tool where one note goes exploring. Your riff stays recognizable, but it never plays the same way twice.</p>
+  <div class="planetes-safe">
+    <span>No viruses or malware</span>
+    <span>No tracking</span>
+    <span>Works fully offline</span>
+  </div>
+  <a class="planetes-btn" href="https://businb.gumroad.com/l/iqqky" target="_blank">GET PLANETES FREE →</a>
+  <p class="planetes-note">macOS · Apple Silicon. The first time, macOS may ask you to click "Open Anyway" in Privacy &amp; Security. That's because the app isn't registered with Apple yet, not because anything is wrong with it.</p>
+</div>
 
 <section class="hero" style="padding:46px 24px 54px;">
   <p class="section-eyebrow">CONTACT</p>
